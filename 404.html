@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Leo Foulds</title>
+    <script type="text/javascript">
+      // Single Page Apps for GitHub Pages
+      // https://github.com/rafgraph/spa-github-pages
+      //
+      // GitHub Pages has no server-side rewrite, so a hard refresh on a deep
+      // link like /projects/necrobotics 404s. GitHub Pages serves this file
+      // for any unknown path; it re-encodes that path into a query string
+      // and redirects to index.html, whose inline script (see index.html)
+      // decodes it back into the real URL via history.replaceState before
+      // React Router mounts and takes over routing client-side.
+      //
+      // pathSegmentsToKeep: 0 for a root deploy (custom domain, or
+      // <user>.github.io). Set to 1 if this ever deploys under a project
+      // subpath (e.g. <user>.github.io/portfolio-website/).
+      var pathSegmentsToKeep = 0;
+
+      var l = window.location;
+      l.replace(
+        l.protocol +
+          "//" +
+          l.hostname +
+          (l.port ? ":" + l.port : "") +
+          l.pathname
+            .split("/")
+            .slice(0, 1 + pathSegmentsToKeep)
+            .join("/") +
+          "/?/" +
+          l.pathname
+            .slice(1)
+            .split("/")
+            .slice(pathSegmentsToKeep)
+            .join("/")
+            .replace(/&/g, "~and~") +
+          (l.search ? "&" + l.search.slice(1).replace(/&/g, "~and~") : "") +
+          l.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
